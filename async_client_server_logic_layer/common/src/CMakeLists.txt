@@ -1,0 +1,13 @@
+cmake_minimum_required(VERSION 3.20)
+project(Common)
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+# file(GLOB SOURCE_FILES *.cpp)
+
+# file(GLOB HEADER_FILES *.h)
+
+# add_executable(${PROJECT_NAME} 
+#     ${SOURCE_FILES}
+# )
